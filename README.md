@@ -6,7 +6,11 @@ That is all this repo is right now.
 
 Two doors open. A bird comes out. It bobs. It goes back in. The doors close.
 
-It is a QML prototype you can play in Qt today. It is **not** an Omarchy plugin yet.
+It is a QML prototype you can play in Qt today. It is **not** an Omarchy plugin... yet?
+
+## Demo
+
+![Cuculus animation demo](cuckoo.gif)
 
 ---
 
